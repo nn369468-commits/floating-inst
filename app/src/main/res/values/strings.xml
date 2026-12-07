@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">floating inst</string>
+    <string name="tagline">متصفح خفيف بنوافذ عائمة فوق كل تطبيقاتك</string>
+
+    <string name="overlay_title">إذن الظهور فوق التطبيقات</string>
+    <string name="overlay_needed">عشان النوافذ تفتح فوق أي تطبيق، أندرويد محتاج إذن «الظهور فوق التطبيقات» منك مرة واحدة.</string>
+    <string name="overlay_granted">الإذن مفعّل، جاهز للاستخدام.</string>
+    <string name="grant_overlay">تفعيل الإذن</string>
+
+    <string name="url_hint">اكتب رابط أو كلمة بحث…</string>
+    <string name="open_window">افتح نافذة عائمة</string>
+    <string name="quick_links">روابط سريعة</string>
+
+    <string name="open_windows">النوافذ المفتوحة</string>
+    <string name="no_windows">مفيش نوافذ مفتوحة دلوقتي</string>
+    <string name="close">إغلاق</string>
+    <string name="bring_front">إظهار</string>
+
+    <string name="tip_drag">اسحب شريط العنوان لتحريك النافذة، واسحب المقبض اللي تحت على الركن لتغيير حجمها. زر التصغير يطوي النافذة لشريط بس.</string>
+    <string name="notif_title">Floating Inst شغال</string>
+    <string name="notif_text">النوافذ العائمة نشطة فوق التطبيقات</string>
+    <string name="notif_new">نافذة جديدة</string>
+    <string name="notif_close_all">إغلاق الكل</string>
+
+    <string name="pick_file">اختر ملف</string>
+    <string name="download_started">بدأ التنزيل</string>
+    <string name="download_failed">التنزيل مش متاح لهذا الرابط</string>
+    <string name="new_tab">صفحة جديدة</string>
+    <string name="allow">سماح</string>
+    <string name="deny">رفض</string>
+    <string name="geo_prompt">الموقع ده عايز يعرف مكانك. هتسمح؟</string>
+    <string name="max_windows">وصلت للحد الأقصى (٨ نوافذ). اقفل نافذة قبل ما تفتح جديدة.</string>
+    <string name="menu_back">‹ رجوع</string>
+    <string name="menu_forward">› تقدم</string>
+    <string name="menu_reload">⟳ تحديث</string>
+    <string name="menu_copy_link">نسخ الرابط</string>
+    <string name="link_copied">تم نسخ الرابط</string>
+    <string name="menu_translate">ترجمة الصفحة</string>
+    <string name="menu_desktop">عرض الصفحة كحاسوب</string>
+    <string name="menu_adblock_on">حجب الإعلانات: مفعّل</string>
+    <string name="menu_adblock_off">حجب الإعلانات: متوقف</string>
+    <string name="menu_history">السجل</string>
+    <string name="menu_clear_history">مسح السجل</string>
+    <string name="history_empty">السجل فاضي لسه</string>
+    <string name="history_cleared">تم مسح السجل</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="unsupported_link">مفيش تطبيق يفتح النوع ده من الروابط: %1$s</string>
+    <string name="media_prompt">الموقع ده عايز يستخدم الكاميرا أو المايك. هتسمح؟</string>
+    <string name="max_tabs">وصلت للحد الأقصى (١٠ تابات) في النافذة دي.</string>
+    <string name="download_unsupported">الرابط ده ملف مولّد داخل الصفحة (blob/data) ومش مدعوم للتنزيل حاليا.</string>
+    <string name="download_done">تم التنزيل</string>
+    <string name="download_failed_reason">فشل تنزيل %1$s: %2$s</string>
+    <string name="dl_hint_denied">الموقع رفض الطلب (ممكن يحتاج تسجيل دخول أو رابط انتهت صلاحيته)</string>
+    <string name="dl_hint_missing">الملف مش موجود على الموقع</string>
+    <string name="dl_hint_space">مفيش مساحة كفاية</string>
+    <string name="dl_hint_storage">مشكلة في التخزين</string>
+    <string name="dl_hint_network">انقطع الاتصال أثناء التنزيل</string>
+    <string name="menu_downloads">التحميلات</string>
+    <string name="dl_empty">مفيش تحميلات لسه</string>
+    <string name="dl_interrupted">اتقطع لما التطبيق اتقفل</string>
+    <string name="dl_save_failed">فشل حفظ الملف في التنزيلات</string>
+    <string name="dl_cant_resume">مش قادر يكمل: الملف اتغير أو السيرفر مش بيدعم الاستكمال</string>
+    <string name="dl_notif_title">تحميلات شغالة: %1$d</string>
+    <string name="dl_st_queued">في الانتظار</string>
+    <string name="dl_st_running">بينزل</string>
+    <string name="dl_st_paused">متوقف مؤقتا</string>
+    <string name="dl_st_done">تم</string>
+    <string name="dl_st_cancelled">اتلغى</string>
+    <string name="dl_st_failed">فشل</string>
+    <string name="dl_pause">إيقاف مؤقت</string>
+    <string name="dl_resume">استكمال</string>
+    <string name="dl_cancel">إلغاء</string>
+    <string name="dl_retry">إعادة المحاولة من الصفر</string>
+    <string name="dl_restart_zero">ابدأ من الصفر</string>
+    <string name="dl_remove">إزالة من القائمة</string>
+    <string name="dl_open">فتح</string>
+    <string name="dl_no_app">مفيش تطبيق يفتح الملف ده</string>
+    <string name="dl_saved_in">%1$s اتحفظ في مجلد التنزيلات</string>
+    <string name="dl_incomplete">الملف وصل ناقص، الاتصال اتقطع</string>
+</resources>

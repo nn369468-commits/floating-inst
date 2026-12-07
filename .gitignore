@@ -1,0 +1,19 @@
+# Build output
+build/
+app/build/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material — never commit
+keystore.properties
+*.keystore
+*.jks
+*.p12
+
+# IDE
+.idea/
+*.iml
+.DS_Store
